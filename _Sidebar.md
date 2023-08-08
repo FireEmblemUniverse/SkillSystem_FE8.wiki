@@ -5,7 +5,7 @@
     + [Adding New Skills](https://github.com/FireEmblemUniverse/SkillSystem_FE8/wiki/Adding-New-Skills)
 * Engine Hacks
     + Necessary
-        + Modular Hooks
+        + [Modular Hooks](https://github.com/FireEmblemUniverse/SkillSystem_FE8/wiki/Modular-Hooks)
     + External + QoL
 
 ### Functionality

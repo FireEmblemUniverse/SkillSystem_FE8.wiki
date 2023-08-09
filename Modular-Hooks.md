@@ -43,7 +43,7 @@ The Mug Loading Calc Loop is run when interpreting a control code in text. The v
 The Post-Action Calc Loop is run immediately after a unit's state is set to have acted for the turn. 
 
 ## Post-Battle Calc Loop
-`void PostBattleFunc(struct Unit* unit)`
+`void PostBattleFunc()`
 
 The Post-Battle Calc Loop is run in place of the normal function that sets if a unit is able to Canto. 
 

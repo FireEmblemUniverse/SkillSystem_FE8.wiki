@@ -76,7 +76,16 @@ The Weapon Usability Calc Loop is run when determining if a unit is able to wiel
 The WTA Calc Loop is run immediately after calculating the weapon triangle stat bonuses. 
 
 ## Turn Loop
-###TODO
+The Turn Loop encompasses a few different calc loops, each with their own signature:
+
+`void StartOfTurnSilentFunc()`
+The `TurnCalcLoop_Silent` list contains functions that run silently at the start of each turn. They take no arguments and return no value. **This is the only turn loop that runs multiple functions per frame: every other loop only runs one function per frame.**
+
+`void StartOfTurnFunc(struct Proc* parent)`
+The `EndOfTurnCalcLoop` list contains functions that run at the startof each turn. They take a proc as an argument, and blocking that proc allows them to apply effects before the loop advances.
+
+`void EndOfTurnFunc(struct Proc* parent)`
+The `EndOfTurnCalcLoop` list contains functions that run at the end of each turn. They take a proc as an argument, and blocking that proc allows them to apply effects before the loop advances.
 
 # Modular Stat Getters
 ###TODO

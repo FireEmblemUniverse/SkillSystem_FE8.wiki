@@ -84,13 +84,17 @@ The `TurnCalcLoop_Silent` list contains functions that run silently at the start
 
 `void StartOfTurnFunc(struct Proc* parent)`
 
-The `EndOfTurnCalcLoop` list contains functions that run at the startof each turn. They take a proc as an argument, and blocking that proc allows them to apply effects before the loop advances.
+The `EndOfTurnCalcLoop` list contains functions that run at the start of each turn. They take a proc as an argument, and blocking that proc allows them to apply effects before the loop advances.
 
 `void EndOfTurnFunc(struct Proc* parent)`
 
 The `EndOfTurnCalcLoop` list contains functions that run at the end of each turn. They take a proc as an argument, and blocking that proc allows them to apply effects before the loop advances.
 
 # Modular Stat Getters
-###TODO
+Modular Stat Getters are used when calculating a unit's stats. All stat getters use the same function signature.
+
+`u8 StatGetterFunc(u8 stat, struct Unit* unit)`
+
+`stat` is the stat as has been calculated so far by the loop. `unit` is the unit whose stat is being calculated. Returns the modified stat, to be passed to the next function in the loop.
 
 

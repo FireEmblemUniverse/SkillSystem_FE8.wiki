@@ -84,7 +84,7 @@ The `TurnCalcLoop_Silent` list contains functions that run silently at the start
 
 `void StartOfTurnFunc(struct Proc* parent)`
 
-The `EndOfTurnCalcLoop` list contains functions that run at the start of each turn. They take a proc as an argument, and blocking that proc allows them to apply effects before the loop advances.
+The `StartOfTurnCalcLoop` list contains functions that run at the start of each turn. They take a proc as an argument, and blocking that proc allows them to apply effects before the loop advances.
 
 `void EndOfTurnFunc(struct Proc* parent)`
 

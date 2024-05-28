@@ -11,3 +11,5 @@ ORG SkillIcon(SkillNameID)
 ```
 
 You now have a skill that will show up in-game with the icon and description that you supplied. This does not give the skill an effect: to do this, you will need to write a function contextually relevant to the desired effect. See [Modular Hooks]() for more information.
+
+EditTest

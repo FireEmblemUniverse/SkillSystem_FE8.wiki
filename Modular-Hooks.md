@@ -70,6 +70,14 @@ The Weapon Usability Calc Loop is run when determining if a unit is able to wiel
 * `1` means the unit can use the weapon, and the loop is exited.
 * `2` means to continue the loop.
 
+## Staff Usability Calc Loop
+`int StaffUsabilityFunc(struct Unit* unit, u16 item, u8 rank)`
+
+The Staff Usability Calc Loop is run when determining if a unit is able to use a staff. The value returned by these functions is one of 3:
+* `0` means the unit cannot use the staff, and the loop is exited.
+* `1` means the unit can use the staff, and the loop is exited.
+* `2` means to continue the loop.
+
 ## WTA Calc Loop
 `void WTAFunc(struct BattleUnit* bunitA, struct BattleUnit* bunitB)`
 

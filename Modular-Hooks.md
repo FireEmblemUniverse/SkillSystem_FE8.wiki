@@ -23,7 +23,7 @@ The Can Unit Double Calc Loop is run when determining if unit A can double unit 
 If the end of the loop is reached without a function returning `0` or `1`, the Attack Speed result is kept.
 
 ## EXP Calc Loop
-`int EXPFunc(int exp, struct BattleUnit* bunitA, struct BattleUnit* bunitB`
+`int EXPFunc(int exp, struct BattleUnit* bunitA, struct BattleUnit* bunitB)`
 
 The EXP Calc Loop is run during post-battle experience gain calculation, immediately following the standard calculation's conclusion. The value returned by these functions is the modified EXP value, or the input `exp` if no changes are made.
 
